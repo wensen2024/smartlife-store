@@ -1,0 +1,62 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0a0f1c;
+color: white;
+}
+
+header {
+text-align: center;
+padding: 20px;
+background: #111;
+}
+
+.hero {
+text-align: center;
+padding: 80px 20px;
+}
+
+.hero h2 {
+font-size: 32px;
+}
+
+button {
+padding: 10px 20px;
+background: #00d4ff;
+border: none;
+color: black;
+cursor: pointer;
+margin-top: 10px;
+}
+
+.products {
+display: flex;
+justify-content: space-around;
+flex-wrap: wrap;
+padding: 40px;
+}
+
+.product {
+background: #111;
+padding: 20px;
+margin: 10px;
+text-align: center;
+width: 250px;
+border-radius: 10px;
+}
+
+.product img {
+width: 100%;
+border-radius: 10px;
+}
+
+.features, .reviews {
+text-align: center;
+padding: 40px;
+}
+
+footer {
+text-align: center;
+padding: 20px;
+background: #111;
+}

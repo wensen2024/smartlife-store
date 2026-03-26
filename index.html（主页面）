@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartLife - 盈指量杭州科技有限公司</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>SmartLife</h1>
+    <p>盈指量杭州科技有限公司</p>
+</header>
+
+<section class="hero">
+    <h2>Upgrade Your Life with Smart Gadgets</h2>
+    <p>Save Time. Work Smarter. Live Better.</p>
+    <button onclick="scrollToProducts()">Shop Now</button>
+</section>
+
+<section id="products" class="products">
+
+```
+<div class="product">
+    <img src="assets/glove.jpg" alt="LED Gloves">
+    <h3>LED Flashlight Gloves</h3>
+    <p>Hands-free lighting for work & outdoor</p>
+    <span>$19.99</span>
+    <a href="https://paypal.me/wenhao/19.99" target="_blank">
+        <button>Buy Now</button>
+    </a>
+</div>
+
+<div class="product">
+    <img src="assets/watch.jpg" alt="Smart Watch">
+    <h3>Smart Fitness Watch</h3>
+    <p>Track health, calls & notifications</p>
+    <span>$39.99</span>
+    <a href="https://paypal.me/wenhao/39.99" target="_blank">
+        <button>Buy Now</button>
+    </a>
+</div>
+
+<div class="product">
+    <img src="assets/powerbank.jpg" alt="Power Bank">
+    <h3>Magnetic Power Bank</h3>
+    <p>Fast portable charging anywhere</p>
+    <span>$29.99</span>
+    <a href="https://paypal.me/wenhao/29.99" target="_blank">
+        <button>Buy Now</button>
+    </a>
+</div>
+```
+
+</section>
+
+<section class="features">
+    <h2>Why Choose Us</h2>
+    <ul>
+        <li>Fast Shipping Worldwide</li>
+        <li>30-Day Money Back Guarantee</li>
+        <li>Secure Payment</li>
+        <li>24/7 Support</li>
+    </ul>
+</section>
+
+<section class="reviews">
+    <h2>Customer Reviews</h2>
+    <p>⭐⭐⭐⭐⭐ “This glove is insane!”</p>
+    <p>⭐⭐⭐⭐⭐ “Best smartwatch ever!”</p>
+    <p>⭐⭐⭐⭐⭐ “Battery never dies now.”</p>
+</section>
+
+<footer>
+    <p>© 2026 盈指量杭州科技有限公司</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
